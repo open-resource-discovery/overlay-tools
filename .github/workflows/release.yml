@@ -63,7 +63,7 @@ jobs:
                   fetch-depth: 0
 
             - name: Create GitHub Release
-              uses: open-resource-discovery/github-release@64c5f9bee60c601da6ce1c7a4d61a31fe8cbf9aa # main
+              uses: open-resource-discovery/github-release@03deab5243c01f5222ab014d8633d04d8a508375 # main
               with:
                   tag-template: 'rel/<version>'
                   version: ${{ inputs.version }}
